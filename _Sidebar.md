@@ -1,23 +1,14 @@
-**[Home](Home)**
-
-**Start**
-- [Concepts](Concepts)
-- [Status and roadmap](Status-and-Roadmap)
-- [Design decisions](Decisions)
-
-**How it works**
+- [Home](Home)
 - [Architecture](Architecture)
-- [Task lifecycle](Task-Lifecycle)
+- [Concepts](Concepts)
+- [Task Lifecycle](Task-Lifecycle)
+- [Flows and Skills](Flows-and-Skills)
+- [Models and Resources](Models-and-Resources)
 - [Jobs](Jobs)
-- [Parking and KV cache](Parking-and-KV-Cache)
-- [Web, browser and logins](Web-and-Browser)
-
-**Run it**
+- [Parking and KV Cache](Parking-and-KV-Cache)
+- [Web and Browser](Web-and-Browser)
+- [CLI Reference](CLI-Reference)
 - [Operations](Operations)
-- [Models and resources](Models-and-Resources)
-- [Desktop](Desktop)
-
-**Reference**
-- [CLI reference](CLI-Reference)
-- [Flows and skills](Flows-and-Skills)
-- [Case studies](Case-Studies)
+- [Decisions](Decisions)
+- [Status and Roadmap](Status-and-Roadmap)
+- [Case Studies](Case-Studies)
